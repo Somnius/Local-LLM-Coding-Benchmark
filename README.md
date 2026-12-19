@@ -1,7 +1,7 @@
 # Local LLM Coding Benchmark (`SMX-WP-2026-01`)
 
 > **Local Coding Agents on a 16 GB Consumer GPU: Fourteen Local LLM Setups on Sixteen Agentic Coding Tasks**
-> **Author:** Lefteris Iliadis ([SomniusX/Somnius](https://github.com/Somnius)) · [lefteros.com](https://lefteros.com)
+> **Author:** Lefteris Iliadis ([SomniusX/Somnius](https://github.com/Somnius)) · [lefteros.com](https://lefteros.com) · [Project page](https://lefteros.com/en/apps/local-llm-coding-benchmark/)
 > **Published:** 19 December 2026 · **Document ID:** `SMX-WP-2026-01`
 
 [![White paper (EN)](https://img.shields.io/badge/🇬🇧%20WHITE%20PAPER%20(EN)-PDF%20(10%20pages)-6f9f2a?style=for-the-badge)](reports/SMX-WP-2026-01_EN.pdf)
