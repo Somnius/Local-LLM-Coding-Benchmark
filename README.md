@@ -4,6 +4,8 @@
 > **Author:** Lefteris Iliadis ([SomniusX/Somnius](https://github.com/Somnius)) · [lefteros.com](https://lefteros.com) · [Project page](https://lefteros.com/en/apps/local-llm-coding-benchmark/)
 > **Published:** 19 December 2026 · **Document ID:** `SMX-WP-2026-01`
 
+> **Published on Zenodo:** the white paper and this repository (v1.0) are archived at [doi.org/10.5281/zenodo.25418234](https://doi.org/10.5281/zenodo.25418234). Cite that DOI for this version, or [10.5281/zenodo.25418233](https://doi.org/10.5281/zenodo.25418233) for whichever version is latest.
+
 [![White paper (EN)](https://img.shields.io/badge/🇬🇧%20WHITE%20PAPER%20(EN)-PDF%20(10%20pages)-6f9f2a?style=for-the-badge)](reports/SMX-WP-2026-01_EN.pdf)
 [![White paper (EL)](https://img.shields.io/badge/🇬🇷%20WHITE%20PAPER%20(EL)-PDF%20(10%20pages)-6f9f2a?style=for-the-badge)](reports/SMX-WP-2026-01_EL.pdf)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25418234.svg)](https://doi.org/10.5281/zenodo.25418234)
