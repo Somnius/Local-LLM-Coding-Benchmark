@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or white paper, please cite it as below."
+type: dataset
+title: "Local Coding Agents on a 16 GB Consumer GPU: Fourteen Local LLM Setups on Sixteen Agentic Coding Tasks"
+authors:
+  - family-names: Iliadis
+    given-names: Lefteris
+    alias: SomniusX
+    website: "https://lefteros.com"
+date-released: 2026-12-19
+version: "1.0"
+identifiers:
+  - type: other
+    value: "SMX-WP-2026-01"
+    description: "Document ID"
+repository-code: "https://github.com/Somnius/Local-LLM-Coding-Benchmark"
+url: "https://github.com/Somnius/Local-LLM-Coding-Benchmark"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - local LLM
+  - agentic coding
+  - quantization
+  - mixture of experts
+  - benchmark
+  - consumer GPU
+preferred-citation:
+  type: report
+  title: "Local Coding Agents on a 16 GB Consumer GPU: Fourteen Local LLM Setups on Sixteen Agentic Coding Tasks"
+  authors:
+    - family-names: Iliadis
+      given-names: Lefteris
+      alias: SomniusX
+      website: "https://lefteros.com"
+  number: "SMX-WP-2026-01"
+  year: 2026
+  month: 12
+  url: "https://github.com/Somnius/Local-LLM-Coding-Benchmark"

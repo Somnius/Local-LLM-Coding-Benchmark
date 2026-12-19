@@ -1,0 +1,12 @@
+devstral-small-2 t7 run1 PASS 71s
+devstral-small-2 t7 run2 PASS 243s
+devstral-small-2 t7 run3 PASS 240s
+devstral-small-2 t8 run1 PASS 19s
+devstral-small-2 t8 run2 PASS 10s
+devstral-small-2 t8 run3 PASS 26s
+devstral-small-2 t9 run1 FAIL 83s
+devstral-small-2 t9 run2 FAIL 41s
+devstral-small-2 t9 run3 FAIL 36s
+devstral-small-2 t10 run1 PASS 17s
+devstral-small-2 t10 run2 PASS 16s
+devstral-small-2 t10 run3 PASS 16s

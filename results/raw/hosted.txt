@@ -1,0 +1,10 @@
+claude-hosted t1 run1 PASS 5s
+claude-hosted t2 run1 PASS 9s
+claude-hosted t3 run1 PASS 8s
+claude-hosted t4 run1 PASS 9s
+claude-hosted t5 run1 PASS 7s
+claude-hosted t6 run1 PASS 6s
+claude-hosted t7 run1 PASS 11s
+claude-hosted t8 run1 PASS 9s
+claude-hosted t9 run1 PASS 17s
+claude-hosted t10 run1 PASS 11s

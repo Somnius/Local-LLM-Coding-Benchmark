@@ -1,0 +1,9 @@
+qwen3.8-27b t1 run1 PASS 16s
+qwen3.8-27b t1 run2 PASS 8s
+qwen3.8-27b t1 run3 PASS 7s
+qwen3.8-27b t2 run1 PASS 27s
+qwen3.8-27b t2 run2 PASS 18s
+qwen3.8-27b t2 run3 PASS 17s
+qwen3.8-27b t3 run1 PASS 35s
+qwen3.8-27b t3 run2 PASS 24s
+qwen3.8-27b t3 run3 PASS 26s

@@ -1,0 +1,13 @@
+{
+  "title": "Local Coding Agents on a 16 GB Consumer GPU: Fourteen Local LLM Setups on Sixteen Agentic Coding Tasks",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "SMX-WP-2026-01. Fourteen local LLM setups tested on one consumer PC (RTX 4080 SUPER 16 GB, 62 GB RAM) against sixteen agentic coding tasks (most setups three runs per task, GLM-4.7-Flash one, some setups the easy tasks only), with deterministic pass/fail checks and hosted Claude Code as a reference. Includes English and Greek white papers, the tasks and runner, every per-run result line, and the oc launcher.",
+  "creators": [{"name": "Iliadis, Lefteris"}],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": ["local LLM", "agentic coding", "quantization", "mixture of experts", "benchmark", "consumer GPU"],
+  "related_identifiers": [
+    {"identifier": "https://github.com/Somnius/Local-LLM-Coding-Benchmark", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}

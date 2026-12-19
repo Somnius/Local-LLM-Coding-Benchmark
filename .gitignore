@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+reports/build/
+# benchmark work copies made by run_eval.sh when WORK is not set
+/benchmark/t[0-9]*/
