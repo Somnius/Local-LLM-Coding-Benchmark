@@ -13,6 +13,14 @@ identifiers:
   - type: other
     value: "SMX-WP-2026-01"
     description: "Document ID"
+doi: "10.5281/zenodo.25418233"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25418233"
+    description: All versions (always the latest)
+  - type: doi
+    value: "10.5281/zenodo.25418234"
+    description: Version v1.0
 repository-code: "https://github.com/Somnius/Local-LLM-Coding-Benchmark"
 url: "https://github.com/Somnius/Local-LLM-Coding-Benchmark"
 license:
@@ -34,6 +42,7 @@ preferred-citation:
       alias: SomniusX/Somnius
       website: "https://lefteros.com"
   number: "SMX-WP-2026-01"
+  doi: "10.5281/zenodo.25418234"
   year: 2026
   month: 12
   url: "https://github.com/Somnius/Local-LLM-Coding-Benchmark"

@@ -6,6 +6,7 @@
 
 [![White paper (EN)](https://img.shields.io/badge/🇬🇧%20WHITE%20PAPER%20(EN)-PDF%20(10%20pages)-6f9f2a?style=for-the-badge)](reports/SMX-WP-2026-01_EN.pdf)
 [![White paper (EL)](https://img.shields.io/badge/🇬🇷%20WHITE%20PAPER%20(EL)-PDF%20(10%20pages)-6f9f2a?style=for-the-badge)](reports/SMX-WP-2026-01_EL.pdf)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25418234.svg)](https://doi.org/10.5281/zenodo.25418234)
 [![License: CC BY 4.0 / MIT](https://img.shields.io/badge/License-CC%20BY%204.0%20%2F%20MIT-475569?style=for-the-badge)](LICENSE)
 
 ---
@@ -104,6 +105,8 @@ python3 -I oc/tests/test_gate.py                      # oc-gate tests on a fake 
 
 ## Citation
 
+Version v1.0 DOI: [10.5281/zenodo.25418234](https://doi.org/10.5281/zenodo.25418234) · DOI for all versions (always the latest): [10.5281/zenodo.25418233](https://doi.org/10.5281/zenodo.25418233)
+
 ```bibtex
 @techreport{iliadis2026localcoding,
   author      = {Iliadis, Lefteris},
@@ -111,6 +114,7 @@ python3 -I oc/tests/test_gate.py                      # oc-gate tests on a fake 
   number      = {SMX-WP-2026-01},
   year        = {2026},
   month       = dec,
+  doi         = {10.5281/zenodo.25418234},
   url         = {https://github.com/Somnius/Local-LLM-Coding-Benchmark}
 }
 ```

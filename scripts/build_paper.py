@@ -110,7 +110,7 @@ def build(lang):
 <header class="top"><div class="mark">lefteros<i>_</i></div><div class="series">{e(meta['series'])}</div>
 <h1>{e(meta['title'])}</h1>
 <div class="meta"><span>{lab[0]}: <a href="https://github.com/Somnius"><b>{e(meta['author'])}</b></a></span><span>{lab[1]}: <b>{e(meta['date'])}</b></span><span>{lab[2]}: <b>{meta['id']}</b></span>
-<span><a href="https://lefteros.com">lefteros.com</a></span><span><a href="https://github.com/Somnius/Local-LLM-Coding-Benchmark">github.com/Somnius/Local-LLM-Coding-Benchmark</a></span></div></header>
+<span><a href="https://lefteros.com">lefteros.com</a></span><span><a href="https://github.com/Somnius/Local-LLM-Coding-Benchmark">github.com/Somnius/Local-LLM-Coding-Benchmark</a></span><span>DOI: <a href="https://doi.org/10.5281/zenodo.25418234"><b>10.5281/zenodo.25418234</b></a></span></div></header>
 {body(md)}
 </body></html>"""
     build_dir = REP / "build"; build_dir.mkdir(exist_ok=True)
