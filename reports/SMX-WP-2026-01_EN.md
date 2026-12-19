@@ -2,7 +2,7 @@
 id: SMX-WP-2026-01
 lang: en
 title: Local Coding Agents on a 16 GB Consumer GPU: Fourteen Local LLM Setups on Sixteen Agentic Coding Tasks
-author: Lefteris Iliadis (SomniusX)
+author: Lefteris Iliadis (SomniusX/Somnius)
 date: 19 December 2026
 series: Technical white paper · Local inference series
 ---

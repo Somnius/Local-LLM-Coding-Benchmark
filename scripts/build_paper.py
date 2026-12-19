@@ -109,7 +109,7 @@ def build(lang):
 <style>{face}{CSS % {'foot': foot}}</style></head><body>
 <header class="top"><div class="mark">lefteros<i>_</i></div><div class="series">{e(meta['series'])}</div>
 <h1>{e(meta['title'])}</h1>
-<div class="meta"><span>{lab[0]}: <b>{e(meta['author'])}</b></span><span>{lab[1]}: <b>{e(meta['date'])}</b></span><span>{lab[2]}: <b>{meta['id']}</b></span>
+<div class="meta"><span>{lab[0]}: <a href="https://github.com/Somnius"><b>{e(meta['author'])}</b></a></span><span>{lab[1]}: <b>{e(meta['date'])}</b></span><span>{lab[2]}: <b>{meta['id']}</b></span>
 <span><a href="https://lefteros.com">lefteros.com</a></span><span><a href="https://github.com/Somnius/Local-LLM-Coding-Benchmark">github.com/Somnius/Local-LLM-Coding-Benchmark</a></span></div></header>
 {body(md)}
 </body></html>"""

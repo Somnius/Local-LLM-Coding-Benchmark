@@ -5,7 +5,7 @@ title: "Local Coding Agents on a 16 GB Consumer GPU: Fourteen Local LLM Setups o
 authors:
   - family-names: Iliadis
     given-names: Lefteris
-    alias: SomniusX
+    alias: SomniusX/Somnius
     website: "https://lefteros.com"
 date-released: 2026-12-19
 version: "1.0"
@@ -31,7 +31,7 @@ preferred-citation:
   authors:
     - family-names: Iliadis
       given-names: Lefteris
-      alias: SomniusX
+      alias: SomniusX/Somnius
       website: "https://lefteros.com"
   number: "SMX-WP-2026-01"
   year: 2026

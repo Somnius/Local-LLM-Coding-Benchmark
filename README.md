@@ -1,7 +1,7 @@
 # Local LLM Coding Benchmark (`SMX-WP-2026-01`)
 
 > **Local Coding Agents on a 16 GB Consumer GPU: Fourteen Local LLM Setups on Sixteen Agentic Coding Tasks**
-> **Author:** Lefteris Iliadis ([SomniusX](https://github.com/Somnius)) · [lefteros.com](https://lefteros.com)
+> **Author:** Lefteris Iliadis ([SomniusX/Somnius](https://github.com/Somnius)) · [lefteros.com](https://lefteros.com)
 > **Published:** 19 December 2026 · **Document ID:** `SMX-WP-2026-01`
 
 [![White paper (EN)](https://img.shields.io/badge/🇬🇧%20WHITE%20PAPER%20(EN)-PDF%20(10%20pages)-6f9f2a?style=for-the-badge)](reports/SMX-WP-2026-01_EN.pdf)
@@ -117,4 +117,4 @@ python3 -I oc/tests/test_gate.py                      # oc-gate tests on a fake 
 
 ## About the author
 
-**Lefteris Iliadis** (SomniusX) has worked with Linux, servers and ERP since 1997. He writes about Linux, security and the tools he builds at [lefteros.com](https://lefteros.com). The blog post that goes with this paper: [Strata on an RTX 4080 SUPER](https://lefteros.com/en/blog/strata-local-llm-rtx-4080-super/) ([Greek](https://lefteros.com/blog/strata-local-llm-rtx-4080-super/)).
+**Lefteris Iliadis** ([SomniusX/Somnius](https://github.com/Somnius)) has worked with Linux, servers and ERP since 1997. He writes about Linux, security and the tools he builds at [lefteros.com](https://lefteros.com). The blog post that goes with this paper: [Strata on an RTX 4080 SUPER](https://lefteros.com/en/blog/strata-local-llm-rtx-4080-super/) ([Greek](https://lefteros.com/blog/strata-local-llm-rtx-4080-super/)).

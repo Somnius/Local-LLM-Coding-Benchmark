@@ -2,7 +2,7 @@
 id: SMX-WP-2026-01
 lang: el
 title: Τοπικοί coding agents σε consumer GPU 16 GB: δεκατέσσερα τοπικά LLM setups σε δεκαέξι agentic coding tasks
-author: Λευτέρης Ηλιάδης (SomniusX)
+author: Λευτέρης Ηλιάδης (SomniusX/Somnius)
 date: 19 Δεκεμβρίου 2026
 series: Τεχνική λευκή βίβλος · Σειρά local inference
 ---
